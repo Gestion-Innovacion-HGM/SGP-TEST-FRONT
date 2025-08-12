@@ -1,0 +1,749 @@
+{
+  "Navbar": {
+    "title": "SGP",
+    "home": "Home"
+  },
+  "Sidebar": {
+    "home": "Home",
+    "userDropdown": {
+      "logout": "Logout"
+    },
+    "settingsDropdown": {
+      "theme": {
+        "title": "Theme",
+        "light": "Light",
+        "dark": "Dark"
+      },
+      "language": {
+        "title": "Language",
+        "english": "English",
+        "spanish": "Spanish"
+      }
+    }
+  },
+  "Login": {
+    "login": "Login",
+    "email": "Email",
+    "password": "Password",
+    "forgot": "Forgot password?",
+    "signup": "Sign up",
+    "loading": "Loading..."
+  },
+  "Routes": {
+    "admin": {
+      "users": "Users",
+      "profiles": "Profiles",
+      "services": "Services",
+      "locations": "Locations",
+      "groups": "Groups",
+      "hirings": "Hirings",
+      "requisites": "Requisites"
+    },
+    "user": {
+      "dashboard": "Certificates"
+    }
+  },
+  "Dashboard": {
+    "documents": {
+      "title": "Documents & Attachments",
+      "tabs": {
+        "pendings": "Pending",
+        "approved": "Approved",
+        "rejected": "Rejected",
+        "reviewed": "Reviewed"
+      },
+      "noDocuments": "No documents",
+      "sendToReviewer": "Send to reviewer",
+      "document": {
+        "format": "Formato",
+        "expeditionDate": "Expedition date",
+        "expirationDate": "Expiration date",
+        "upload": "Upload",
+        "edit": "Edit",
+        "chips": {
+          "PENDIENTE": "Pending",
+          "APROBADO": "Approved",
+          "RECHAZADO": "Rejected",
+          "REVISADO": "Reviewed",
+          "ELIMINADO": "Deleted"
+        },
+        "actions": {
+          "APROBADO": "Approve",
+          "RECHAZADO": "Reject",
+          "PENDIENTE": "Pending",
+          "REVISADO": "Review",
+          "ELIMINADO": "Delete"
+        },
+        "attachments": "Attachments",
+        "noAttachments": "No attachments"
+      }
+    }
+  },
+  "Admin": {
+    "back": "Back",
+    "title": "Admin Panel",
+    "description": "Welcome to the admin panel. You can manage the roles, requisites, towers, floors, groups, hirings, profiles, services and users here.",
+    "tables": {
+      "nextPage": "Siguiente",
+      "previousPage": "Anterior"
+    },
+    "RequisitesPage": {
+      "title": "Requisites",
+      "topContent": {
+        "search": "Search requisite",
+        "statusFilter": "Status",
+        "columnsFilter": "Columns",
+        "createRequisite": "Create requisite",
+        "formTitle": "New requisite",
+        "totalRequisites": "Total: {total} requisites",
+        "rowsPerPage": "Rows per page:"
+      },
+      "table": {
+        "name": "Name",
+        "isActive": "Is active",
+        "actions": "Actions"
+      },
+      "form": {
+        "title": "New requisite",
+        "hasExpiration": "Requires expiration",
+        "hasExpirationYes": "Yes",
+        "hasExpirationNo": "No",
+        "expirationValue": "Expiration value",
+        "expirationUnit": "Expiration unit",
+        "days": "Day",
+        "months": "Month",
+        "years": "Year",
+        "requiredFields": "Required fields are marked with *",
+        "inputLabel": "Requisite",
+        "inputPlaceholder": "Requisite name",
+        "textareaLabel": "Description",
+        "textareaPlaceholder": "Requisite description",
+        "formatLabel": "Format",
+        "formatPlaceholder": "Requisite format",
+        "submitBtn": "Create requisite",
+        "loadingBtn": "Loading..."
+      },
+      "actions": {
+        "details": {
+          "action": "Details",
+          "title": "Requisite details"
+        },
+        "disable": {
+          "action": "Disable",
+          "title": "Disable requisite",
+          "confirm": "Are you sure you want to disable this requisite?",
+          "loadingBtn": "Loading...",
+          "submitBtn": "Disable"
+        },
+        "edit": {
+          "action": "Edit",
+          "title": "Edit requisite",
+          "submitBtn": "Edit requisite",
+          "loadingBtn": "Loading..."
+        }
+      }
+    },
+    "LocationsPage": {
+      "title": "Ubications",
+      "tabs": {
+        "towers": "Towers",
+        "floors": "Floors"
+      },
+      "TowersTable": {
+        "title": "Towers",
+        "topContent": {
+          "search": "Search towers",
+          "statusFilter": "Status",
+          "columnsFilter": "Columns",
+          "formTitle": "Create tower",
+          "totalLocations": "Total: {total} towers",
+          "rowsPerPage": "Rows per page:"
+        },
+        "table": {
+          "tower": "Tower",
+          "isActive": "Is active",
+          "actions": "Actions"
+        },
+        "form": {
+          "requiredFields": "Required fields are marked with *",
+          "inputLabel": "Tower",
+          "inputPlaceholder": "Tower name",
+          "submitBtn": "Create tower",
+          "loadingBtn": "Loading..."
+        },
+        "actions": {
+          "details": {
+            "action": "Details",
+            "title": "Tower details"
+          },
+          "disable": {
+            "action": "Disable",
+            "title": "Disable tower",
+            "confirm": "Are you sure you want to disable this tower?",
+            "loadingBtn": "Loading...",
+            "submitBtn": "Disable"
+          },
+          "edit": {
+            "action": "Edit",
+            "title": "Edit tower",
+            "submitBtn": "Edit tower",
+            "loadingBtn": "Loading..."
+          }
+        }
+      },
+      "FloorsTable": {
+        "title": "Floors",
+        "topContent": {
+          "search": "Search floors",
+          "statusFilter": "Status",
+          "columnsFilter": "Columns",
+          "formTitle": "Create floor",
+          "totalLocations": "Total: {total} floors",
+          "rowsPerPage": "Rows per page:"
+        },
+        "table": {
+          "floor": "Floor",
+          "isActive": "Is active",
+          "actions": "Actions"
+        },
+        "form": {
+          "requiredFields": "Required fields are marked with *",
+          "inputLabel": "Floor",
+          "inputPlaceholder": "Floor name",
+          "submitBtn": "Create floor",
+          "loadingBtn": "Loading..."
+        }
+      },
+      "actions": {
+        "details": {
+          "action": "Details",
+          "title": "Location details"
+        },
+        "disable": {
+          "action": "Disable",
+          "title": "Disable location",
+          "confirm": "Are you sure you want to disable this location?",
+          "loadingBtn": "Loading...",
+          "submitBtn": "Disable"
+        },
+        "edit": {
+          "action": "Edit",
+          "title": "Edit location",
+          "submitBtn": "Edit location",
+          "loadingBtn": "Loading..."
+        }
+      }
+    },
+    "GroupsPage": {
+      "title": "Groups",
+      "topContent": {
+        "search": "Search groups",
+        "statusFilter": "Status",
+        "columnsFilter": "Columns",
+        "formTitle": "Create group",
+        "totalGroups": "Total: {total} groups",
+        "rowsPerPage": "Rows per page:"
+      },
+      "table": {
+        "name": "Name",
+        "actions": "Actions"
+      },
+      "form": {
+        "requiredFields": "Required fields are marked with *",
+        "inputLabel": "Group",
+        "inputPlaceholder": "Group name",
+        "submitBtn": "Create group",
+        "loadingBtn": "Loading..."
+      },
+      "actions": {
+        "details": {
+          "action": "Details",
+          "title": "Group details"
+        },
+        "disable": {
+          "action": "Disable",
+          "title": "Disable group",
+          "confirm": "Are you sure you want to disable this group?",
+          "loadingBtn": "Loading...",
+          "submitBtn": "Disable"
+        },
+        "edit": {
+          "action": "Edit",
+          "title": "Edit group",
+          "submitBtn": "Edit group",
+          "loadingBtn": "Loading..."
+        }
+      }
+    },
+    "HiringsPage": {
+      "title": "Hirings",
+      "topContent": {
+        "search": "Search hirings",
+        "statusFilter": "Status",
+        "columnsFilter": "Columns",
+        "formTitle": "Create hiring",
+        "totalHirings": "Total: {total} hirings",
+        "rowsPerPage": "Rows per page:"
+      },
+      "table": {
+        "name": "Name",
+        "isActive": "Is active",
+        "actions": "Actions"
+      },
+      "form": {
+        "requiredFields": "Required fields are marked with *",
+        "inputLabel": "Hiring",
+        "inputPlaceholder": "Hiring type",
+        "submitBtn": "Create hiring",
+        "loadingBtn": "Loading...",
+        "requisites": {
+          "title": "Requisites",
+          "selectLabel": "Requisites (multiple selection)"
+        }
+      },
+      "actions": {
+        "details": {
+          "action": "Details",
+          "title": "Hiring details"
+        },
+        "disable": {
+          "action": "Disable",
+          "title": "Disable hiring",
+          "confirm": "Are you sure you want to disable this hiring?",
+          "loadingBtn": "Loading...",
+          "submitBtn": "Disable"
+        },
+        "edit": {
+          "action": "Edit",
+          "title": "Edit hiring",
+          "submitBtn": "Edit hiring",
+          "loadingBtn": "Loading..."
+        }
+      }
+    },
+    "ProfilesPage": {
+      "title": "Profiles",
+      "topContent": {
+        "search": "Search profiles",
+        "statusFilter": "Status",
+        "columnsFilter": "Columns",
+        "formTitle": "Create profile",
+        "totalProfiles": "Total: {total} profiles",
+        "rowsPerPage": "Rows per page:"
+      },
+      "table": {
+        "name": "Name",
+        "actions": "Actions"
+      },
+      "form": {
+        "requiredFields": "Required fields are marked with *",
+        "inputLabel": "Profile",
+        "inputPlaceholder": "Profile name",
+        "submitBtn": "Create profile",
+        "loadingBtn": "Loading...",
+        "requisites": {
+          "title": "Requisites",
+          "selectLabel": "Requisites (multiple selection)"
+        }
+      },
+      "actions": {
+        "details": {
+          "action": "Details",
+          "title": "Profile details"
+        },
+        "disable": {
+          "action": "Disable",
+          "title": "Disable profile",
+          "confirm": "Are you sure you want to disable this profile?",
+          "loadingBtn": "Loading...",
+          "submitBtn": "Disable"
+        },
+        "edit": {
+          "action": "Edit",
+          "title": "Edit profile",
+          "submitBtn": "Edit profile",
+          "loadingBtn": "Loading..."
+        }
+      }
+    },
+    "ServicesPage": {
+      "title": "Services",
+      "topContent": {
+        "search": "Search services",
+        "statusFilter": "Status",
+        "columnsFilter": "Columns",
+        "formTitle": "Create service",
+        "totalServices": "Total: {total} services",
+        "rowsPerPage": "Rows per page:",
+        "searchFilters": {
+          "label": "Search by:",
+          "name": "Name",
+          "code": "Code",
+          "costCenter": "Cost center",
+          "category": "Category"
+        }
+      },
+      "table": {
+        "category": "Category",
+        "name": "Name",
+        "code": "Code",
+        "costCenter": "Cost center",
+        "qualificationDistinctiveNumber": "Qualification distinctive number",
+        "groupId": "Group",
+        "profileIds": "Profiles",
+        "locations": "Locations",
+        "requisiteIds": "Requisites",
+        "actions": "Actions"
+      },
+      "form": {
+        "requiredFields": "Required fields are marked with *",
+        "category": {
+          "selectLabel": "Category",
+          "selectPlaceholder": "Select category",
+          "assistanceLabel": "Assistance",
+          "administrativeLabel": "Administrative"
+        },
+        "service": {
+          "title": "Service",
+          "inputLabel": "Service",
+          "inputPlaceholder": "Name of service"
+        },
+        "code": {
+          "inputLabel": "Code",
+          "inputPlaceholder": "Service code"
+        },
+        "costCenter": {
+          "inputLabel": "Cost center",
+          "inputPlaceholder": "Cost center code"
+        },
+        "qualificationDistinctiveNumber": {
+          "inputLabel": "Qualification distinctive number",
+          "inputPlaceholder": "Número distintivo de calificación"
+        },
+        "group": {
+          "selectLabel": "Group"
+        },
+        "profile": {
+          "title": "Profiles",
+          "selectLabel": "Profiles (multiple selection)"
+        },
+        "requisite": {
+          "title": "Requisites",
+          "selectLabel": "Requisites (multiple selection)"
+        },
+        "locations": {
+          "label": "Locations",
+          "tower": "Tower",
+          "floor": "Floor",
+          "addBtn": "Add",
+          "removeBtn": "Remove"
+        },
+        "submitBtn": "Create service",
+        "loadingBtn": "Loading..."
+      },
+      "actions": {
+        "details": {
+          "action": "Details",
+          "title": "Service details"
+        },
+        "disable": {
+          "action": "Disable",
+          "title": "Disable service",
+          "confirm": "Are you sure you want to disable this service?",
+          "loadingBtn": "Loading...",
+          "submitBtn": "Disable"
+        },
+        "edit": {
+          "action": "Edit",
+          "title": "Edit service",
+          "submitBtn": "Edit service",
+          "loadingBtn": "Loading..."
+        }
+      }
+    },
+    "UsersPage": {
+      "title": "Users",
+      "topContent": {
+        "search": "Search users",
+        "statusFilter": "Status",
+        "columnsFilter": "Columns",
+        "formTitle": "Create user",
+        "totalUsers": "Total: {total} users",
+        "rowsPerPage": "Rows per page:",
+        "searchFilters": {
+          "label": "Search by:",
+          "username": "Username",
+          "identification": "Identification",
+          "fullName": "Full name",
+          "firstName": "First name",
+          "secondName": "Second name",
+          "lastName": "Last name",
+          "secondLastName": "Second last name",
+          "email": "Email"
+        }
+      },
+      "table": {
+        "id": "Id",
+        "identificationType": "ID. Type",
+        "firstName": "First name",
+        "secondName": "Second name",
+        "surname": "Last name",
+        "secondSurname": "Second last name",
+        "email": "Email",
+        "birthdate": "Birthdate",
+        "sex": "Gender",
+        "documentId": "ID Document",
+        "militaryId": "Military ID",
+        "roles": "Roles",
+        "actions": "Actions"
+      },
+      "form": {
+        "requiredFields": "Required fields are marked with *",
+        "submitBtn": "Create user",
+        "loadingBtn": "Loading...",
+        "personalInformation": {
+          "label": "Personal information",
+          "identification": {
+            "inputLabel": "Identification",
+            "inputPlaceholder": "1000000001"
+          },
+          "identificationType": {
+            "selectLabel": "ID. Type",
+            "selectPlaceholder": "Select ID. Type"
+          },
+          "documentTypeOptions": {
+            "cc": "citizenship ID",
+            "ce": "Foreigner ID",
+            "pa": "Passport"
+          },
+          "fullName": {
+            "inputLabel": "Full name",
+            "inputPlaceholder": "Juan Felipe Perez Gonzalez"
+          },
+          "firstName": {
+            "inputLabel": "First name",
+            "inputPlaceholder": "Juan"
+          },
+          "secondName": {
+            "inputLabel": "Second name",
+            "inputPlaceholder": "Felipe"
+          },
+          "lastName": {
+            "inputLabel": "Last name",
+            "inputPlaceholder": "Perez"
+          },
+          "secondLastName": {
+            "inputLabel": "Second last name",
+            "inputPlaceholder": "Gonzalez"
+          },
+          "email": {
+            "inputLabel": "Email",
+            "inputPlaceholder": "miemail@example.com"
+          },
+          "birthdate": "Birthdate",
+          "gender": {
+            "selectLabel": "Gender",
+            "selectPlaceholder": "Man, Woman, Other..."
+          },
+          "genderOptions": {
+            "man": "Man",
+            "woman": "Woman",
+            "undetermined": "Indeterminate o intersexual"
+          },
+          "phone": {
+            "inputLabel": "Phone",
+            "inputPlaceholder": "3123456789"
+          },
+          "hasMilitaryCard": {
+            "label": "Has military card?",
+            "yes": "Yes",
+            "no": "No"
+          },
+          "militaryCardClass": {
+            "selectLabel": "Class of military card",
+            "selectPlaceholder": "Select"
+          },
+          "militaryCardNumber": {
+            "inputLabel": "Number of military card",
+            "inputPlaceholder": "0123456789"
+          },
+          "militaryCardDistrict": {
+            "inputLabel": "District of military card",
+            "inputPlaceholder": "01"
+          },
+          "militaryCardClassOptions": {
+            "firstClass": "First class",
+            "secondClass": "Second class"
+          }
+        },
+        "ubicationInformation": {
+          "label": "Ubication information",
+          "city": {
+            "selectLabel": "City",
+            "selectPlaceholder": "Select"
+          },
+          "department": {
+            "selectLabel": "Department",
+            "selectPlaceholder": "Select"
+          },
+          "typeOfRoad": {
+            "selectLabel": "Type of road",
+            "selectPlaceholder": "Select"
+          },
+          "typeOfRoadOptions": {
+            "street": "Street",
+            "avenue": "Avenue",
+            "carrer": "carrer",
+            "circular": "Circular",
+            "cross": "Cross",
+            "diagonal": "Diagonal",
+            "sidewalk": "Sidewalk"
+          },
+          "neighboordhood": {
+            "inputLabel": "Neighboordhood",
+            "inputPlaceholder": "Laureles"
+          },
+          "principalAddress": {
+            "inputPlaceholder": "01 Norte"
+          },
+          "secondAddress": {
+            "inputPlaceholder": "1A"
+          },
+          "thirdAddress": {
+            "inputPlaceholder": "123"
+          },
+          "propertyType": {
+            "selectLabel": "Type of property",
+            "selectPlaceholder": "Select"
+          },
+          "propertyTypeOptions": {
+            "apartment": "Apartment",
+            "house": "House",
+            "office": "Office",
+            "local": "Local",
+            "urbanization": "Urbanization",
+            "unit": "Unit",
+            "lot": "Lot",
+            "farm": "Farm",
+            "ranch": "Ranch",
+            "bunker": "Bunker",
+            "other": "Other"
+          },
+          "propertyTypeName": {
+            "inputLabel": "Name of property type",
+            "inputPlaceholder": "Apartment # 9"
+          },
+          "blockOrInterior": {
+            "selectLabel": "Block or interior",
+            "selectPlaceholder": "Select"
+          },
+          "blockOrInteriorName": {
+            "inputLabel": "Block or interior name",
+            "inputPlaceholder": "Block # 1"
+          },
+          "blockTypeOptions": {
+            "block": "Block",
+            "square": "Square",
+            "interior": "Interior",
+            "zone": "Zone",
+            "room": "Room"
+          },
+          "observation": {
+            "inputLabel": "Observation",
+            "inputPlaceholder": "Observation of address"
+          }
+        },
+        "userInformation": {
+          "label": "User information",
+          "roles": {
+            "selectLabel": "Roles (multiple selection)",
+            "selectPlaceholder": "Select user roles",
+            "options": {
+              "superuser": "Superuser",
+              "moderator": "Moderator",
+              "coordinator": "Coordinator",
+              "collaborator": "Collaborator"
+            }
+          },
+          "hiring": {
+            "selectLabel": "Hiring"
+          },
+          "group": {
+            "selectLabel": "Group"
+          },
+          "services": {
+            "selectLabel": "Services (multiple selection)"
+          },
+          "profile": {
+            "selectLabel": "Profile"
+          }
+        }
+      },
+      "editForm": {
+        "action": "Edit",
+        "title": "Edit user",
+        "submitBtn": "Update user",
+        "loadingBtn": "Loading...",
+        "requiredFields": "Required fields are marked with *",
+        "roles": {
+          "selectLabel": "Roles",
+          "selectPlaceholder": "Select user rol",
+          "options": {
+            "superuser": "Super user",
+            "moderator": "Moderator",
+            "coordinator": "Coordinator",
+            "collaborator": "Colaborator"
+          }
+        }
+      },
+      "documents": {
+        "title": "Documents & Attachments",
+        "tabs": {
+          "pendings": "Pending",
+          "approved": "Approved",
+          "rejected": "Rejected",
+          "reviewed": "Reviewed"
+        },
+        "noDocuments": "No documents",
+        "document": {
+          "format": "Formato",
+          "expirationDate": "Expiration date",
+          "chips": {
+            "PENDIENTE": "Pending",
+            "APROBADO": "Approved",
+            "RECHAZADO": "Rejected",
+            "REVISADO": "Reviewed",
+            "ELIMINADO": "Deleted"
+          },
+          "actions": {
+            "APROBADO": "Approve",
+            "RECHAZADO": "Reject",
+            "PENDIENTE": "Pending",
+            "REVISADO": "Review",
+            "ELIMINADO": "Delete"
+          },
+          "attachments": "Attachments",
+          "noAttachments": "No attachments"
+        }
+      },
+      "actions": {
+        "details": {
+          "action": "Details",
+          "title": "User details"
+        },
+        "disable": {
+          "action": "Disable",
+          "title": "Disable user",
+          "confirm": "Are you sure you want to disable this user?",
+          "submitBtn": "Disable",
+          "loadingBtn": "Loading..."
+        }
+      }
+    }
+  },
+  "Notifications": {
+    "title": "Notifications",
+    "sendNotification": "Send notification",
+    "markAllAsRead": "Mark all as read"
+  }
+}
